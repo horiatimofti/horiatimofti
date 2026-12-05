@@ -11,7 +11,7 @@ and limitations.
 
 | Project | What it does | Status |
 |---|---|---|
-| [**Option Pricing: Black–Scholes and Heston Models**](https://github.com/horiatimofti/option-pricing-heston-fourier) | Prices European options under constant and stochastic volatility, and compares two numerical methods (Monte Carlo simulation and Fourier transform) on accuracy and speed. Includes an interactive demo. | In progress: Black–Scholes done, Heston next |
+| [**Option Pricing: Black–Scholes and Heston Models**](https://github.com/horiatimofti/option-pricing-heston-fourier) | Prices European options under constant and stochastic volatility, and compares two numerical methods (Monte Carlo simulation and Fourier transform) on accuracy and speed. Includes an interactive demo. | Black–Scholes and Heston implemented and tested, with Greeks, walkthrough notebooks and an interactive demo |
 | **Pairs Trading Strategy Backtest** | Tests a cointegration-based pairs trading strategy on historical data, strictly out of sample and after transaction costs. | Planned |
 
 ## Focus areas
